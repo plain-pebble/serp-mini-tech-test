@@ -1,0 +1,10 @@
+{
+  "name": "mini-serp",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:26-bookworm",
+  "forwardPorts": [5173],
+  "tasks": {
+    "install": "npm ci",
+    "dev": "npm run dev -- --host 0.0.0.0",
+    "test": "npm run test:run"
+  }
+}
